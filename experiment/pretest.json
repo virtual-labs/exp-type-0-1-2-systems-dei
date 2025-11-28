@@ -2,7 +2,7 @@
   "version": 2.0,
   "questions": [
     {
-      "question": "Why do we perform Laplace Transform?",
+      "question": "1. Why do we perform Laplace Transform?",
       "answers": {
         "a": "It is useful for study of transient responses (or time responses) of Linear Time-Invariant Systems (LTIS). ",
         "b": "It is also utilised to solve complex differential equations.",
@@ -14,7 +14,7 @@
       "difficulty": "beginner"
     },
     {
-      "question": "Why Transfer Function is always realised in S domain?",
+      "question": "2. Why Transfer Function is always realised in S domain?",
       "answers": {
         "a": "To calculate output y(t) of system in time domain the convolution of the input with the response signal is to be calculated. This makes it a complex process.",
         "b": "Mathematics involved in Transformation of the equation made the realization easier to understand.",
@@ -25,7 +25,7 @@
       "difficulty": "beginner"
     },
     {
-      "question": "What is the Laplace transform of Ramp Response?",
+      "question": "3. What is the Laplace transform of Ramp Response?",
       "answers": {
         "a": "1/S<sup>3</sup>",
         "b": "1/S<sup>2</sup>",
@@ -36,7 +36,7 @@
       "difficulty": "beginner"
     },
         {
-      "question": "Statement: An impulse response is defined as signal caused due to sudden change in amplitude. <br><br> Example: Impulse response are taken into consideration while testing breaking mechanism of designed automobile.",
+      "question": "4. Statement: An impulse response is defined as signal caused due to sudden change in amplitude. <br><br> Example: Impulse response are taken into consideration while testing breaking mechanism of designed automobile.",
       "answers": {
         "a": "Example is able to explain the statement.",
         "b": "Example is contradicting the information.",
@@ -47,7 +47,7 @@
       "difficulty": "beginner"
     },
         {
-      "question": "Which of the following statement is correct?",
+      "question": "5. Which of the following statement is correct?",
       "answers": {
         "a": "Based on the presence of poles at origin we can classify Type of system",
         "b": "Type 0 system has more poles at origin compare to type 1 and 2 system.",
